@@ -2,6 +2,7 @@ package br.com.campos.spring_boot_essentials.service;
 
 import br.com.campos.spring_boot_essentials.database.model.ExerciciosEntity;
 import br.com.campos.spring_boot_essentials.database.repository.IExerciciosRepository;
+import br.com.campos.spring_boot_essentials.dto.ExercicioDto;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -15,5 +16,17 @@ public class ExerciciosService {
 
     public List<ExerciciosEntity> findAll(){
         return exerciciosRepository.findAll();
+    }
+
+    public void save(ExercicioDto exercicioDto){
+        ExerciciosEntity exercicio = ExerciciosEntity.builder()
+                    .nome(exercicioDto.getNome())
+                    .grupoMuscular(exercicioDto.getGrupoMuscular())
+                .build();
+        exerciciosRepository.save(exercicio);
+    }
+
+    public List<ExerciciosEntity> getExerciciosByGrupoMuscular(String grupoMuscular){
+        return exerciciosRepository.findAllByGrupoMuscular(grupoMuscular);
     }
 }

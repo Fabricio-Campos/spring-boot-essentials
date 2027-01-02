@@ -25,7 +25,7 @@ public class AlunosEntity {
     @Column(nullable = false, unique = true)
     private String email;
 
-    @OneToOne
+    @OneToOne(cascade = {CascadeType.PERSIST, CascadeType.MERGE}, fetch = FetchType.EAGER)
     @JoinColumn(name="avalicao_fisica_id")
     private AvaliacoesFisicasEntity avaliacoesFisicas;
 

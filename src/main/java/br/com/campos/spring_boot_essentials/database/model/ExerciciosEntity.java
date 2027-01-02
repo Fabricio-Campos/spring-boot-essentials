@@ -22,5 +22,5 @@ public class ExerciciosEntity {
     private String nome;
 
     @Column(name = "grupo_muscular", nullable = false)
-    private String grupoMuscalar;
+    private String grupoMuscular;
 }

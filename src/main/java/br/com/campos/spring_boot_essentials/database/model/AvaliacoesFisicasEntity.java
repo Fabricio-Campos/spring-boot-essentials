@@ -6,7 +6,7 @@ import lombok.*;
 import java.math.BigDecimal;
 
 @Entity
-@Table(name = "avalicoes_fisicas")
+@Table(name = "avaliacoes_fisicas")
 @NoArgsConstructor
 @AllArgsConstructor
 @Getter

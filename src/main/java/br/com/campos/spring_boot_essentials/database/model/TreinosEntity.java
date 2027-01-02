@@ -21,7 +21,7 @@ public class TreinosEntity {
     private Integer id;
 
     @Column(nullable = false, length = 50)
-    private BigDecimal nome;
+    private String nome;
 
     @ManyToOne
     @JoinColumn(name = "aluno_id")
