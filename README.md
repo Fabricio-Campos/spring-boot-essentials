@@ -49,4 +49,4 @@ Treino:
 ```
 
 ## Documentação
-![Swagger UI](docs/swagger.png)
+![Swagger UI](docs/swagger-academia.png)
