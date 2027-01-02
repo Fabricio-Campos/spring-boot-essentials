@@ -70,9 +70,6 @@ public class AlunosService {
         //2. deletar o aluno
         alunosRepository.deleteById(alunoId);
 
-        if(1 == 1){
-            throw new RuntimeException("Aluno deletado com sucesso");
-        }
         //3. deletar
         //Erro INESPERADO
         //transacao rollback
